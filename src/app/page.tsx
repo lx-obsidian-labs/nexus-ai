@@ -1,26 +1,26 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Sparkles, MessageSquare, Globe, Briefcase, ArrowRight, Bot, Code2, Zap, Shield, Activity } from "lucide-react"
+import { Sparkles, MessageSquare, Globe, Briefcase, ArrowRight, Bot, Code2, Zap, Activity } from "lucide-react"
 import { APP_NAME, APP_DESCRIPTION } from "@/lib/constants"
 
 const features = [
   {
     icon: MessageSquare,
     title: "AI Chat",
-    description: "Have intelligent conversations with Llama 3, DeepSeek, Mistral, Qwen, and MiniMax models. Switch models mid-conversation with real-time streaming.",
-    highlights: ["Multiple AI models", "Real-time streaming", "Chat history & search"],
+    description: "Choose from NVIDIA Nemotron and Meta Llama 3.1 models, or let Auto select a model for the task. Responses stream as they arrive.",
+    highlights: ["Five model options", "Streaming responses", "Chat history & search"],
   },
   {
     icon: Code2,
     title: "Coding Agent",
-    description: "Expert programming assistant that helps you write, debug, explain, and refactor code across all major languages.",
-    highlights: ["Full code generation", "Multi-language support", "Best practices"],
+    description: "Use coding and agent modes for programming help, with generated files available in the conversation workspace.",
+    highlights: ["Coding and agent modes", "Tool-assisted workflows", "Generated file workspace"],
   },
   {
     icon: Globe,
     title: "Web Search",
-    description: "Search the web in real-time and get AI-powered answers with cited sources and up-to-date information.",
-    highlights: ["Real-time search", "Source citations", "Current information"],
+    description: "Connect SerpAPI or Google Custom Search to retrieve current web results for your questions.",
+    highlights: ["SerpAPI or Google Search", "Search results in chat", "Optional provider setup"],
   },
   {
     icon: Briefcase,
@@ -31,9 +31,9 @@ const features = [
 ]
 
 const stats = [
-  { label: "AI Models", value: "5", icon: Activity },
-  { label: "Response Time", value: "< 2s", icon: Zap },
-  { label: "Uptime", value: "99.9%", icon: Shield },
+  { label: "Available models", value: "5", icon: Activity },
+  { label: "Chat responses", value: "Streaming", icon: Zap },
+  { label: "Built-in tools", value: "Search + code", icon: Code2 },
 ]
 
 export default function Home() {
@@ -139,7 +139,7 @@ export default function Home() {
               Ready to Get Started?
             </h2>
             <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-md mx-auto">
-              Join thousands of users already leveraging AI to boost their productivity.
+              Start with a focused workspace for chat, coding assistance, research, and optional web search.
             </p>
             <div className="mt-8 flex items-center justify-center gap-4">
               <Button size="default" className="w-full sm:w-auto rounded-full shadow-lg shadow-primary/25 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300" asChild>
