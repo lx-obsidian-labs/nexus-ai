@@ -4,7 +4,11 @@ import { createClient, createAdminClient } from "@/lib/supabase/server"
 import { revalidatePath } from "next/cache"
 
 function getAppUrl(): string {
-  return process.env.NEXT_PUBLIC_APP_URL || `https://${process.env.VERCEL_URL}` || "http://localhost:3000"
+  const appUrl = process.env.NEXT_PUBLIC_APP_URL?.trim()
+  if (appUrl) return appUrl
+
+  const vercelUrl = process.env.VERCEL_URL?.trim()
+  return vercelUrl ? `https://${vercelUrl}` : "http://localhost:3000"
 }
 
 export async function signUp(email: string, password: string, fullName?: string) {
